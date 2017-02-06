@@ -3,8 +3,7 @@
 1.1	- Create a New Java Project Web project (Taanayel_lesfermes) 
           [[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/1.png|alt=octocat]]
 
-1.2	 
- 		Click on next 
+1.2	 	Click on next 
  [[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/2.png|alt=octocat]]
 
 Make sure that you checked the checkbox to Generate web.xml is created.
@@ -16,7 +15,7 @@ Make sure that you checked the checkbox to Generate web.xml is created.
  
 [[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/3.png|alt=octocat]]
 
-Create these 2 packages  magic.srv.Temperature, magic.cls.Temperature so your project will be this format :
+Create these 2 packages magic.srv.Temperature,magic.cls.Temperature so your project will be this format:
  [[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/4.png|alt=octocat]]
 
  
@@ -37,7 +36,7 @@ Then put them inside the project that you created in the previous steps
 
 Then you have to replace the content of the web.xml inside the project with the web.xml from the project you already download it from GitHub “Taanayel_lesfermes\Taanayel_lesfermes\WebContent\WEB-INF”. Don’t forget to replace the java code of the 2 classes SiteTemeprature and TemperatureAPI , you will find the content under this location “Taanayel_lesfermes\Taanayel_lesfermes\src\magic”.
 
-Code Description
+**Code Description**
 
 We are using  @Path("/taanayelTempService") to specify the name of the WS, in our case it will be taanayelTempService
 

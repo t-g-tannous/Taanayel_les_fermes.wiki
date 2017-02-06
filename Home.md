@@ -2,7 +2,8 @@
 
 1.1	- Create a New Java Project Web project (Taanayel_lesfermes) 
           [[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/1.png|alt=octocat]]
-1.2	 	Click on next 
+
+1.2	 Click on next 
 
  [[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/2.png|alt=octocat]]
 

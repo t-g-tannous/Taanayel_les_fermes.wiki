@@ -5,7 +5,8 @@
 
 1.2	 
  		Click on next 
- 
+ [[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/2.png|alt=octocat]]
+
 Make sure that you checked the checkbox to Generate web.xml is created.
 
 
@@ -13,19 +14,24 @@ Make sure that you checked the checkbox to Generate web.xml is created.
  
 1-2 Create packages
  
+[[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/3.png|alt=octocat]]
 
 Create these 2 packages  magic.srv.Temperature, magic.cls.Temperature so your project will be this format :
- 
+ [[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/4.png|alt=octocat]]
+
  
 You also need to create the 2 class SiteTemeprature and TemperatureAPI,
 
- 
+ [[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/5.png|alt=octocat]]
+
 1.3	Download the project from this link https://github.com/t-g-tannous/Taanayel_les_fermes
 
 Once the project is downloaded, you need to copy the Jar files  inside the lib folder from this directory 
 “Taanayel_lesfermes\Taanayel_lesfermes\WebContent\WEB-INF\lib”.
 
 Then put them inside the project that you created in the previous steps
+
+[[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/6.png|alt=octocat]]
 
  
 
@@ -46,6 +52,7 @@ You just need to put the port number that you are using.
 
 And this is the response of the Web service
  
+[[https://github.com/t-g-tannous/Taanayel_les_fermes/blob/master/Taanayel_lesfermes/Documentation/7.png|alt=octocat]]
 
 I did an example on how to call this web service from an html page you will find it under this directory “Taanayel_lesfermes\Client Demo\ GetTemperature.html”
 You need to modify the html file line 16 to put your server name and the correct port, then run the html file. 

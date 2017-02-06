@@ -59,4 +59,4 @@ You need to modify the html file line 16 to put your server name and the correct
 
 NB: Pay attention if you are using the html file on the server directly, you will get A CORS problem .
 
-Reference: “https://sites.google.com/a/isae.edu.lb/create-ws-rest-tomcat/”
+
